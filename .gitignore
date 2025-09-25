@@ -1,0 +1,6 @@
+*.txt
+imp-data*
+test-data*
+/main
+*.enc
+.DS_Store
